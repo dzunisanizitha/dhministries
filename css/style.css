@@ -684,7 +684,7 @@ body {
 .highlight-box { background: var(--gold); color: var(--dark-purple); padding: 15px 20px; margin: 20px 0; border-radius: var(--border-radius); font-weight: bold; }
 .mini-cta { display: inline-block; background: var(--dark-purple); color: var(--gold); padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: 0.3s; }
 .mini-cta:hover { background: var(--gold); color: var(--dark-purple); }
-.ministry-video { flex: 1 1 450px; max-width: 600px; text-align: center; }
+.ministry-video { flex: 1 1 100px; max-width: 600px; text-align: center; }
 .ministry-video img, .ministry-video iframe { width: 100%; height: auto; border-radius: var(--border-radius); margin-top: 15px; }
 .video-summary { font-size: 0.95rem; margin-top: 8px; }
 
@@ -698,13 +698,13 @@ body {
 
 .ministries-cta { background: var(--dark-purple); color: rgb(248, 193, 52); text-align: left; padding: 60px 10%; }
 .ministries-cta h2 { font-size: 2.2rem; margin-bottom: 15px; color: rgb(248, 193, 52); }
-.ministries-cta p { font-size: 1rem; margin-bottom: 15px; color: rgb(248, 193, 52); }
+.ministries-cta p { font-size: 1rem; margin-bottom: 15px; color:var(--white)}
 .cta-button { display: inline-block; background: var(--gold); color: var(--dark-purple); padding: 14px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: 0.3s; }
 .cta-button:hover { background: #e6c200; }
 
 @media (max-width: 1024px) { .ministry { flex-direction: column; } }
 @media (max-width: 768px) { .banner-text h1 { font-size: 2.2rem; } .banner-text p { font-size: 1.1rem; } .ministry-text h2 { font-size: 1.6rem; } .ministry { display: flex; flex-wrap: wrap; gap: 30px; padding: 20px 6%; } }
-@media (max-width: 480px) { .ministry-text { padding: 0 10px; } .ministry-text p, .video-summary { font-size: 0.95rem; } .mini-cta, .cta-button { font-size: 0.95rem; padding: 10px 18px; } }
+@media (max-width: 480px) { .ministries-cta {margin-top: -100px;}  .ministry-text { padding: 0 10px; } .ministry-text p, .video-summary { font-size: 0.95rem; } .mini-cta, .cta-button { font-size: 0.95rem; padding: 10px 18px; } }
 
 
 /* === MINISTRY SECTION DONE>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> === */
@@ -1010,9 +1010,6 @@ text-align: left;
     padding: 2rem 1rem; /* slightly smaller padding on mobile */
   }
 }
-
-
-
 /* CONTACT PAGE DONE  it also share DONATION FORM STYLE>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
 
 
